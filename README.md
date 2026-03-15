@@ -2,10 +2,14 @@
 Simple Multithreaded C++ Epoll Web Server
 
 Build:
-g++ main.cpp server.cpp threadpool.cpp -pthread -o server
+mkdir build
+cd build
+cmake ..
+cmake --build .
 
 Run:
-./server
+cd ..
+build/server
 
 Open in browser:
 http://localhost:8080
